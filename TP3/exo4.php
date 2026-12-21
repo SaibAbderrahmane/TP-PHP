@@ -7,7 +7,8 @@ $array = [
     "superDelo@hotmail.com" ,
     "karimSaidi@gmail.com",
     "abdodaffr@outlook.com" ,
-    "mrDelobbo@hotmail.com"
+    "mrDelobbo@hotmail.com" ,
+    "balo3a@hotmail.com"
 ] ;
 
 
